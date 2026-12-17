@@ -24,7 +24,7 @@ jobs:
     
     steps:
       - name: Setup PSE
-        uses: invisirisk/pse-action@latest
+        uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
           api_url: ${{env.IR_URL}}
           app_token: ${{ env.IR_TOKEN }}
